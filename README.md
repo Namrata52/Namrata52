@@ -5,9 +5,9 @@
 <img width="2520" height="auto" alt="coding gif" src="https://private-user-images.githubusercontent.com/74038190/241764371-9d0fd0c4-5c7f-4122-b884-64a1e1685d2d.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY1NDE3NzEsIm5iZiI6MTc5NjU0MTQ3MSwicGF0aCI6Ii83NDAzODE5MC8yNDE3NjQzNzEtOWQwZmQwYzQtNWM3Zi00MTIyLWI4ODQtNjRhMWUxNjg1ZDJkLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA2VDA3MTc1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgyY2QyZjg2NGE0NmQ0MDU1MWRiYTBmNDY1ODBjMGU1YjNmN2JhYWY2Y2NiNWRiM2UyNGMzMmQ5ZWNmNDY3YzImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.ouDFTkCKADmFbA9j3W-MVLydw8I8LVfdDYyxGDoHRqM" />
 
 
-- 🔭 I’m currently working on **Creators-workflow**
+- 🔭 I’m currently working on **Langchain_Agentic_AI**
 
-- 🌱 I’m currently learning **Nextjs , Typescript**
+- 🌱 I’m currently learning **Nextjs , Typescript, AI**
 
 - 💬 Ask me about **MERN**
 
